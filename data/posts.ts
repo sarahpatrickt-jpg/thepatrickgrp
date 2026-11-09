@@ -5367,6 +5367,116 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "pending-sales-record-low-november-buyer-window-oakland-county-2026",
+    title:
+      "Pending Sales Just Hit a Record Low. That Is the Best News an Oakland County Buyer Has Had All Year.",
+    excerpt:
+      "Redfin says fewer homes are going under contract than at any point in its records, while rates have eased three weeks running. For a prepared buyer, the November market is quieter than it will be again until next fall.",
+    date: "2026-11-09",
+    author: "Sarah",
+    category: "Buyer Tips",
+    readTime: "6 min read",
+    image: "/images/insights/how-to-win-bidding-war.jpg",
+    imageAlt:
+      "Couple reviewing an offer at a table with their real estate advisor",
+    relatedSlugs: [
+      "june-2026-quiet-buyer-window-oakland-county",
+      "oakland-county-days-on-market-negotiating-leverage-august-2026",
+      "seller-concessions-arm-share-oakland-county-september-2026",
+    ],
+    relatedCitySlugs: [
+      "troy-mi",
+      "rochester-hills-mi",
+      "royal-oak-mi",
+      "west-bloomfield-mi",
+      "clarkston-mi",
+      "shelby-township-mi",
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Redfin reported on November 5 that pending home sales fell to 275,484 in the four weeks ending November 1, the lowest level in its weekly records, which go back to 2021. Pending sales were down 16.4 percent from a year earlier, the decline showed up in every metro Redfin tracks, and the share of listings with a price cut rose to 21.2 percent. The headlines wrote themselves: buyers have walked away.",
+      },
+      {
+        type: "paragraph",
+        text: "Read the same week from the other side. Freddie Mac's 30-year fixed averaged 7.18 percent on November 5, its third straight weekly decline. Rates are still high, but they are moving the right direction while most of the competition has stopped looking. Markets do not hand out many weeks like that. When they do, it is usually in November.",
+      },
+      {
+        type: "h2",
+        text: "A Record Low Is a Count of Buyers, Not a Price",
+      },
+      {
+        type: "paragraph",
+        text: "Pending sales measure how many people signed a contract. They say nothing about whether the homes those people wanted were worth less. In Oakland County, they were not. Redfin's county data for the three months ending September put the median sale price at $379,000, up 1.1 percent from a year earlier. RE/MAX of Southeastern Michigan put the September county median at $381,500. Values are holding. What changed is the pace: homes took a median of 27 days to sell, up from 24 a year earlier. That gap is small on paper and meaningful at the negotiating table.",
+      },
+      {
+        type: "stat-row",
+        stats: [
+          {
+            label: "U.S. pending sales, 4 weeks to Nov. 1",
+            value: "275,484",
+            note: "Redfin, lowest in records back to 2021, down 16.4% year over year",
+          },
+          {
+            label: "30-year fixed, Nov. 5",
+            value: "7.18%",
+            note: "Freddie Mac, third straight weekly decline",
+          },
+          {
+            label: "Oakland County median days on market",
+            value: "27",
+            note: "Redfin, three months ending September, up from 24",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Why November Favors the Buyer Who Is Ready",
+      },
+      {
+        type: "paragraph",
+        text: "I have watched this pattern through several cycles. Buyer traffic thins after Halloween and does not come back until the middle of January. Sellers who list or stay listed through the holidays usually have a reason: a job start, a closed purchase elsewhere, an estate to settle. Those sellers care about certainty and a clean timeline more than they care about squeezing out the last $5,000. Pair that with fewer competing offers and a rate that has eased, and the leverage sits with the buyer who can actually close.",
+      },
+      {
+        type: "paragraph",
+        text: "The math is modest but real. On a $380,000 home with 10 percent down, principal and interest at 7.18 percent come to roughly $2,317 a month. If you negotiate a seller credit toward a permanent rate buydown instead of a price cut, the payment can drop further than the same dollars would move the price. In a thin market, that request gets a hearing. In April, with three offers on the table, it usually does not.",
+      },
+      {
+        type: "callout",
+        label: "The part the headline leaves out",
+        text: "A record low in pending sales does not mean prices are about to fall here. Oakland County's median is still up year over year. If you are waiting for a 2008-style discount, you will likely wait through the one stretch of the year when competition is lightest and pay spring prices with spring competition instead.",
+      },
+      {
+        type: "two-col",
+        left: {
+          label: "If You Are Buying",
+          text: "Get fully underwritten approval now, not a prequalification letter. Ask your Realtor® to pull every listing over 30 days on market in your target area and look at price history. Lead with terms the seller values, such as a flexible close or a short inspection window, and ask for a credit toward your rate rather than only a lower price. If rates keep easing, you can refinance later. You cannot go back and buy in a quieter market.",
+        },
+        right: {
+          label: "If You Are Selling",
+          text: "The buyers touring in November are the serious ones. Price within the range the last 90 days of closed sales support, not the range from last spring. Be ready to offer a rate credit instead of a larger price cut, since it often costs you less and moves the buyer's payment more. A home that sits into January competes with the fresh spring inventory, and that rarely helps the final number.",
+        },
+      },
+      {
+        type: "h2",
+        text: "What to Do Before Thanksgiving",
+      },
+      {
+        type: "bullets",
+        items: [
+          "Get full underwriting approval so your offer reads as certain, not conditional.",
+          "Ask your lender to quote the payment with a 1-point permanent buydown, so you know what a seller credit is worth to you.",
+          "Make a short list of homes over 30 days on market with at least one price reduction.",
+          "Decide in advance what you would trade for a lower payment: closing date, possession, or appliances.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Every cycle has a stretch where the national story and the local opportunity point in opposite directions. This is one of them. The record low is real, and it reflects a lot of buyers deciding to wait. The ones who do not wait are negotiating against fewer people, with rates moving in their favor, on homes that are holding their value. That is not a crisis. For a prepared buyer in Oakland County, it is the setup.",
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
