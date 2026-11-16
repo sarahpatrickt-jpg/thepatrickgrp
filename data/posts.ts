@@ -5477,6 +5477,119 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "median-down-7-percent-since-july-seasonal-oakland-county-november-2026",
+    title:
+      "Prices Are Down 7 Percent Since July. That Headline Is Measuring the Calendar.",
+    excerpt:
+      "Southeast Michigan's median has slipped every month since July, and October sales fell by double digits. Compare October to last October instead, and Oakland County prices are still up. Here is how to read it.",
+    date: "2026-11-16",
+    author: "Sarah",
+    category: "Market Update",
+    readTime: "6 min read",
+    image: "/images/insights/best-time-to-sell.jpg",
+    imageAlt: "For sale sign in front of a well-maintained suburban home",
+    relatedSlugs: [
+      "oakland-county-sales-down-prices-up-august-2026",
+      "zillow-early-winter-metro-detroit-inventory-october-2026",
+      "rates-7-28-october-listing-vs-spring-oakland-county-2026",
+    ],
+    relatedCitySlugs: [
+      "birmingham-mi",
+      "troy-mi",
+      "rochester-hills-mi",
+      "royal-oak-mi",
+      "clarkston-mi",
+      "shelby-township-mi",
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Two reports landed last week, and together they made for an uneasy headline. Crain's Detroit Business, citing Realcomp data, reported that the median sale price of a house or condo in Southeast Michigan has fallen more than 7 percent since July, to $283,000. A few days earlier, the RE/MAX of Southeastern Michigan Housing Report showed metro Detroit closed sales down 13.9 percent in October from a year ago, with pending sales down 10.1 percent. Read quickly, that sounds like the start of a price slide.",
+      },
+      {
+        type: "paragraph",
+        text: "It is not. One of those numbers is measuring the market. The other is mostly measuring the time of year.",
+      },
+      {
+        type: "h2",
+        text: "Month Over Month Is the Wrong Ruler in the Fall",
+      },
+      {
+        type: "paragraph",
+        text: "Home prices in Southeast Michigan follow the calendar and the weather more than most people realize. The higher-priced homes, the ones with yards and square footage, tend to close in late spring and summer. By fall, the mix of what sells tilts toward smaller homes and condos, and the median drifts down with it. That happens in strong years and weak years alike. Comparing October to July is like comparing a January electric bill to an August one and concluding you have stopped using air conditioning.",
+      },
+      {
+        type: "paragraph",
+        text: "The comparison that tells you something is October against last October. On that ruler, Realcomp CEO Karen Kage noted that median prices are still at five-year October highs. The RE/MAX numbers agree: the metro Detroit median rose 2.1 percent year over year to $322,188, and Oakland County's median rose 2.6 percent to $374,375.",
+      },
+      {
+        type: "stat-row",
+        stats: [
+          {
+            label: "Oakland County October sales",
+            value: "1,203",
+            note: "RE/MAX of Southeastern Michigan, down 12.8% from 1,380",
+          },
+          {
+            label: "Oakland County October median",
+            value: "$374,375",
+            note: "RE/MAX, up 2.6% from $365,000 a year ago",
+          },
+          {
+            label: "Metro Detroit months of supply",
+            value: "3.9",
+            note: "RE/MAX, still below the roughly 6 months that marks a balanced market",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "What Actually Changed: The Count, Not the Value",
+      },
+      {
+        type: "paragraph",
+        text: "The real news in October is volume. Fewer people bought, across every county RE/MAX tracks. Macomb sales fell 15.5 percent, Wayne 14.4 percent, Oakland 12.8 percent, and Livingston 9 percent. With rates still above 7 percent, a lot of buyers decided this was not their year, and a lot of owners with low-rate mortgages decided the same about selling.",
+      },
+      {
+        type: "paragraph",
+        text: "When both sides step back at once, prices tend to hold while the pace slows. That is what we are seeing. Livingston's median was up 5.1 percent to $409,750 on fewer sales. Macomb's was up 1.5 percent to $270,000. Every cycle I have worked through has a phase like this, where activity cools well before values do, and sometimes values never follow at all. The cycles that ended in real price declines had something this one lacks: a wave of forced sellers. Today's owners mostly have equity and fixed payments they can live with.",
+      },
+      {
+        type: "callout",
+        label: "The number to watch instead",
+        text: "Months of supply rose to 3.9 across metro Detroit. That is up meaningfully, and it is the honest signal of a cooling market. But it is still below the roughly 6 months that marks a balanced market. Buyers have more choice and more time. They do not yet have the upper hand on price across the board.",
+      },
+      {
+        type: "two-col",
+        left: {
+          label: "If You Are Buying",
+          text: "Do not wait for the July-to-October drop to keep going into spring. Seasonal softness tends to reverse when the spring buyers return. Use what this season does offer: more listings to compare, sellers who have been on the market for weeks, and room to ask for concessions or a rate credit. Judge any home against closed sales from the last 90 days, not against a headline.",
+        },
+        right: {
+          label: "If You Are Selling",
+          text: "Your home is not worth 7 percent less than it was in July. But the buyer pool is smaller, so the gap between a well-priced listing and an optimistic one is wider than it was in the spring. Price against recent closed sales in your own neighborhood, prepare the home as if it were May, and expect a longer timeline. Sellers who chase the market down with small cuts usually net less than those who start in the right place.",
+        },
+      },
+      {
+        type: "h2",
+        text: "How to Read the Next Few Reports",
+      },
+      {
+        type: "bullets",
+        items: [
+          "Expect medians to keep easing month over month through January. That is the season, and it happens most years.",
+          "Look at year-over-year medians by county. As long as Oakland stays positive, values are holding.",
+          "Watch months of supply. A move toward 5 or 6 would be a real shift in leverage.",
+          "Watch pending sales. They lead closed sales by a month or two and will show a turn before prices do.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Markets this size do not turn on a single month, and they rarely turn in the direction the scariest headline points. What October showed is a quieter Southeast Michigan market with fewer transactions and stable values. That calls for more careful pricing on one side and more patient shopping on the other. It does not call for panic on either.",
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
