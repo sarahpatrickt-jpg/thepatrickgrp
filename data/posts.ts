@@ -5590,6 +5590,115 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "home-sales-2010-pace-oakland-county-not-2010-november-2026",
+    title:
+      "Home Sales Are Moving at a 2010 Pace. Oakland County Is Not Living in 2010.",
+    excerpt:
+      "National existing-home sales just fell to their slowest pace since 2010. Anyone who sold a house here in 2010 knows why that comparison breaks down the moment you look past the sales count.",
+    date: "2026-11-30",
+    author: "Sarah",
+    category: "Market Update",
+    readTime: "6 min read",
+    image: "/images/insights/spring-2026-market-update.jpg",
+    imageAlt: "Suburban Southeast Michigan homes on a quiet residential street",
+    relatedSlugs: [
+      "median-down-7-percent-since-july-seasonal-oakland-county-november-2026",
+      "pending-sales-record-low-november-buyer-window-oakland-county-2026",
+      "months-of-supply-4-9-national-vs-oakland-county-september-2026",
+    ],
+    relatedCitySlugs: [
+      "birmingham-mi",
+      "troy-mi",
+      "rochester-hills-mi",
+      "royal-oak-mi",
+      "west-bloomfield-mi",
+      "clarkston-mi",
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "The National Association of Realtors reported on November 12 that existing-home sales fell to an annualized pace of 3.75 million in October. That is the slowest since August 2010, down 5.5 percent from September and 8.8 percent from a year earlier. A week later, Freddie Mac's 30-year fixed jumped to 7.28 percent from 7.11 percent, ending a four-week run of declines. The comparison made the rounds quickly: we are back to the Great Recession.",
+      },
+      {
+        type: "paragraph",
+        text: "In Southeast Michigan, 2010 is not an abstract benchmark. This region was close to the center of that crash. So it is worth being precise about what the two years share, and what they do not.",
+      },
+      {
+        type: "h2",
+        text: "The Same Sales Count, a Different Market",
+      },
+      {
+        type: "paragraph",
+        text: "In 2010, sales were low because buyers could not or would not buy, and many of the homes that did sell were sold by people who had no choice. Realcomp's figures for June 2010 show 571 of Oakland County's 1,793 sales were foreclosures, roughly one in three. The median foreclosure sold for $61,500. Even the median non-foreclosure home sold for just $152,000. Prices were falling because forced sellers set the comps, and every distressed sale dragged the next appraisal down with it.",
+      },
+      {
+        type: "paragraph",
+        text: "Sales are low in 2026 for nearly the opposite reason. Owners are not being forced out. They are choosing to stay, many of them holding mortgages well below today's rates and plenty of equity. NAR's October median was $416,700, up 0.4 percent from a year earlier and the 40th straight month of year-over-year gains. In Oakland County, the RE/MAX of Southeastern Michigan Housing Report put the October median at $374,375, up 2.6 percent. Low volume with rising prices is a stalemate, not a collapse.",
+      },
+      {
+        type: "stat-row",
+        stats: [
+          {
+            label: "U.S. existing-home sales, October",
+            value: "3.75M",
+            note: "NAR annualized pace, slowest since August 2010",
+          },
+          {
+            label: "Oakland County foreclosure share, June 2010",
+            value: "~32%",
+            note: "Realcomp, 571 of 1,793 sales",
+          },
+          {
+            label: "Oakland County median, October 2026",
+            value: "$374,375",
+            note: "RE/MAX of Southeastern Michigan, up 2.6% year over year",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "The Number That Deserves the Attention",
+      },
+      {
+        type: "paragraph",
+        text: "If there is a real warning in the NAR report, it is not the sales count. It is inventory. National supply rose to 5.1 months, the highest since November 2015, with 1.59 million homes for sale, up 4.6 percent from a year ago. That is a market drifting toward balance, and in some Sun Belt metros past it. Southeast Michigan is moving the same direction from a much tighter starting point. Last week's RE/MAX report put metro Detroit at 3.9 months of supply. Buyers here have more choice than they did in the spring, but they are not yet in a buyer's market.",
+      },
+      {
+        type: "callout",
+        label: "What would make this look like 2010",
+        text: "Not slow sales. Forced sales. Watch for rising delinquencies, job losses concentrated in the auto sector, or a wave of owners who cannot carry their payments. None of those are showing up in local data today. Until they do, a 2010 sales pace is a measure of patience, not distress.",
+      },
+      {
+        type: "two-col",
+        left: {
+          label: "If You Are Buying",
+          text: "Do not wait for 2010 prices. The conditions that produced them are not here. What you can get is time and negotiating room: fewer competing offers, longer days on market, and sellers open to a rate buydown credit. With rates back above 7 percent, a credit that lowers your payment is often worth more to you than the same dollars off the price.",
+        },
+        right: {
+          label: "If You Are Selling",
+          text: "Your equity is real, and the market is not discounting it. What has changed is the size of the buyer pool. Price against closed sales from the last 90 days in your own neighborhood, not against a spring peak. A listing priced right in December faces less competition than the same house in March, when the inventory that has been waiting all winter comes out at once.",
+        },
+      },
+      {
+        type: "h2",
+        text: "How I Would Read the Next Few Months",
+      },
+      {
+        type: "bullets",
+        items: [
+          "Expect more headlines comparing today to 2010. Check whether the story is about sales volume or about prices. They are different stories.",
+          "Watch local months of supply. A move from 3.9 toward 5 or 6 would shift real leverage to buyers.",
+          "Watch the share of distressed sales in Realcomp reporting. That is the number that separated 2010 from every other slow year.",
+          "Treat rate swings of a quarter point as noise. Treat a sustained move as a reason to revisit your plan.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Slow markets come in two kinds. One is driven by people who have to sell, and it pulls prices down with it. The other is driven by people who choose not to, and it mostly just gets quiet. Southeast Michigan has lived through both. This is the quiet kind. That calls for patience and careful pricing, not fear.",
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
