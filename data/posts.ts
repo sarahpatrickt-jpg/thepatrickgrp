@@ -5699,6 +5699,119 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "realcomp-pre-market-listing-network-oakland-county-sellers-december-2026",
+    title:
+      "Realcomp Just Opened a Pre-Market Network. The Pitch Will Be About Days on Market. The Real Value Is a Price Test.",
+    excerpt:
+      "Michigan's largest MLS now lets sellers show a home to local agents before it goes public, with no days on market and no listing history. In a market with 1.78 new listings for every new contract, how you use it matters.",
+    date: "2026-12-08",
+    author: "Sarah",
+    category: "Seller Tips",
+    readTime: "6 min read",
+    image: "/images/insights/sorting-by-preparation.jpg",
+    imageAlt: "Professionally staged home interior ready for market",
+    relatedSlugs: [
+      "private-listing-pitch-compass-mls-lawsuits-oakland-county-sellers-october-2026",
+      "rates-7-28-october-listing-vs-spring-oakland-county-2026",
+      "metro-detroit-contract-cancellations-17-percent-october-2026",
+    ],
+    relatedCitySlugs: [
+      "birmingham-mi",
+      "bloomfield-hills-mi",
+      "troy-mi",
+      "rochester-hills-mi",
+      "west-bloomfield-mi",
+      "northville-mi",
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Last Wednesday, Realcomp, the Farmington Hills MLS that serves more than 15,000 brokers, agents, and appraisers and is the largest Realtor-owned MLS in Michigan, launched what it calls a Pre-Market Listing Network. As DBusiness reported, it lets a listing brokerage share a home with every other Realcomp subscriber before the home is marketed to the public. Nothing goes to Zillow, Realtor.com, or brokerage websites. No days on market accrue. No listing history is created. A list price is not even required.",
+      },
+      {
+        type: "paragraph",
+        text: "In October I wrote about the private listing pitch coming from national brokerages, and the discount that tends to come with it. This is a different animal, and it deserves a fair read. It is run by the MLS itself, it is open to every subscriber regardless of brokerage, and the seller signs an acknowledgement that exposure is limited. That is a reasonable design. The question is what it is actually good for in this market.",
+      },
+      {
+        type: "h2",
+        text: "The Feature Everyone Will Sell Is the Least Useful One",
+      },
+      {
+        type: "paragraph",
+        text: "The headline benefit will be the blank days-on-market counter. Sellers have learned that a stale listing invites low offers, so a quiet start with no clock running sounds like free insurance. But a counter only goes stale if the price is wrong. Hiding the clock does not fix the price. It postpones the moment you find out.",
+      },
+      {
+        type: "paragraph",
+        text: "The local numbers make the point. Real Estate One's November housing report, built on Realcomp data across the five-county region, counted 5,498 new single-family listings in October against 3,087 new pending contracts. That is 1.78 new listings for every new pending, compared with 1.45 to 1.58 in each of the past three Octobers. Average time to contract stretched to 34 days from 32, and 34 percent of new pendings followed a price reduction, up from 25 percent in October 2023. In Oakland County alone, new pendings fell to 906, down 10 percent from September.",
+      },
+      {
+        type: "stat-row",
+        stats: [
+          {
+            label: "New listings per new pending, Oct.",
+            value: "1.78",
+            note: "SE Michigan five-county, vs. 1.45 to 1.58 the prior three Octobers",
+          },
+          {
+            label: "Pendings after a price cut",
+            value: "34%",
+            note: "Up from 25% in October 2023, per Realcomp data",
+          },
+          {
+            label: "30-year fixed, Dec. 3",
+            value: "7.21%",
+            note: "Freddie Mac, vs. 6.19% a year earlier",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Add the national backdrop. Freddie Mac's 30-year average sat at 7.21 percent last week, a full point above a year ago. Redfin reported pending sales down 14.7 percent from last year. And as of Friday, CME FedWatch put the odds of a rate hike at this week's Fed meeting above 92 percent. Buyers are scarce and selective. In that environment, the first two weeks a home is public are the most valuable two weeks it will ever have, because that is when every active buyer sees it at once.",
+      },
+      {
+        type: "h2",
+        text: "Where the Pre-Market Network Earns Its Keep",
+      },
+      {
+        type: "paragraph",
+        text: "Used well, this is a price test with a built-in focus group. The agents searching it are working with buyers who are actively looking right now, which is exactly who you want reacting to your number before the public does. If three buyer agents look and none of them call, you learned something for the price of a week, and your public launch starts at the right number instead of correcting toward it.",
+      },
+      {
+        type: "callout",
+        label: "My rule for clients",
+        text: "Treat pre-market as a short, structured test, not a waiting room. Set the exit date before you enter, seven to ten days is plenty, and decide in advance what response would justify your price and what response means it moves. A pre-market period with no end date tends to become a quiet listing that never gets the launch it needed.",
+      },
+      {
+        type: "bullets",
+        items: [
+          "Enter with a price, even though the system does not require one. Feedback on a number is useful. Feedback on a house with no number is mostly polite.",
+          "Have the home fully prepared before it enters. Agents form opinions from the first look, and you do not get a second first look.",
+          "Track who looked and who asked. Silence from the agents most active in your price band is data.",
+          "Keep the public launch ready to go. Photos, description, and showing schedule should be finished before the test starts, not after it ends.",
+        ],
+      },
+      {
+        type: "two-col",
+        left: {
+          label: "If You Are Selling",
+          text: "This is worth using if you are uncertain about price or want to gauge one specific buyer pool, such as a move-up buyer in your own neighborhood. It is not worth using as a way to avoid a market that has more listings than buyers. That market is waiting for you either way.",
+        },
+        right: {
+          label: "If You Are Buying",
+          text: "Any Realcomp subscriber can search the network, so ask your Realtor® whether they are checking it. A pre-market home has no competing public traffic yet, and a seller testing the water is often more open to a direct, clean offer than the same seller three weeks into a public listing.",
+        },
+      },
+      {
+        type: "h2",
+        text: "The Longer View",
+      },
+      {
+        type: "paragraph",
+        text: "Every cycle produces a new tool that promises sellers a way around the market. Coming-soon statuses, office exclusives, and now a pre-market network. The tools change. The market underneath them does not: the right price, shown to the most buyers, at the moment of most attention, still wins. Realcomp built a sensible version of this idea. Use it to sharpen your price, then step into the open market with confidence.",
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
