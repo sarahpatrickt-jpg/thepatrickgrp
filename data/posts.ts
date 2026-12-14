@@ -5812,6 +5812,122 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "inventory-up-new-listings-down-stale-listings-oakland-county-december-2026",
+    title:
+      "Inventory Is Up 8 Percent. New Listings Are Down 8 Percent. Only One of Those Numbers Is Real Supply.",
+    excerpt:
+      "The national headline says buyers finally have more homes to choose from. Read one line further and the growth is homes that did not sell. Here is what that means in Oakland County this winter.",
+    date: "2026-12-14",
+    author: "Sarah",
+    category: "Market Update",
+    readTime: "6 min read",
+    image: "/images/insights/october-2026-southeast-michigan-market-update.jpg",
+    imageAlt: "Southeast Michigan residential neighborhood viewed in late fall",
+    relatedSlugs: [
+      "months-of-supply-4-9-national-vs-oakland-county-september-2026",
+      "median-down-7-percent-since-july-seasonal-oakland-county-november-2026",
+      "pending-sales-record-low-november-buyer-window-oakland-county-2026",
+    ],
+    relatedCitySlugs: [
+      "birmingham-mi",
+      "troy-mi",
+      "rochester-hills-mi",
+      "royal-oak-mi",
+      "west-bloomfield-mi",
+      "clarkston-mi",
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Realtor.com's November housing report landed last Monday, and the line that traveled was the inventory number. Active listings nationally reached about 1.16 million, up 8.2 percent from a year ago. For buyers who spent three years fighting over scraps, that reads like relief.",
+      },
+      {
+        type: "paragraph",
+        text: "Read one line further. New listings fell 8.0 percent from last year. Realtor.com said it plainly: the inventory growth is coming from homes sitting on the market longer, not from new sellers arriving. Those are two very different markets, and which one you are looking at changes how you should buy and how you should sell.",
+      },
+      {
+        type: "h2",
+        text: "More Homes Is Not the Same as More Choices",
+      },
+      {
+        type: "paragraph",
+        text: "A rising inventory count can mean two things. Either more owners decided to sell, which is genuine new supply, or the same homes are taking longer to find a buyer, which is accumulation. The first gives buyers more options. The second gives buyers more leverage on a specific set of homes, most of which were priced for a market that ended in the spring.",
+      },
+      {
+        type: "paragraph",
+        text: "The rest of the report confirms which one this is. Pending listings were down 13.5 percent year over year, the sharpest decline since September 2023. Median days on market stretched to 67, four days longer than last year. And 19.0 percent of listings carried a price cut. With 30-year rates holding around 7.2 percent after last week's inflation data, as Real Estate News reported, buyers are not absorbing what is already listed, and owners who do not have to move are staying put.",
+      },
+      {
+        type: "stat-row",
+        stats: [
+          {
+            label: "Active listings, Nov.",
+            value: "+8.2%",
+            note: "About 1.16 million nationally, per Realtor.com",
+          },
+          {
+            label: "New listings, Nov.",
+            value: "-8.0%",
+            note: "Year over year. The growth is not new sellers",
+          },
+          {
+            label: "Midwest vs. pre-pandemic",
+            value: "-24.0%",
+            note: "Active inventory still below typical 2017 to 2019 levels",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "The Oakland County Read",
+      },
+      {
+        type: "paragraph",
+        text: "Here is the part the national story skips. Realtor.com's own regional breakdown puts Midwest inventory 24.0 percent below pre-pandemic norms, while the South and West are now above them. Southeast Michigan never built the cushion of new construction that Texas and Florida did, so we started this slowdown short on homes and we are still short on homes.",
+      },
+      {
+        type: "paragraph",
+        text: "That shows up in price. Redfin's three-month median for Oakland County sits near $364,000, up about 4.5 percent from a year ago, even as the national median asking price fell 3.0 percent. Locally, the slowdown has shown up in time and in negotiation rather than in broad price declines. In October, Real Estate One's report on Realcomp data found 34 percent of new pendings across the region followed a price reduction. That is the accumulation effect in miniature: the homes that sell are often the ones that adjusted.",
+      },
+      {
+        type: "callout",
+        label: "What I watch instead",
+        text: "Ignore the total listing count this time of year. Watch the share of active listings that have been on the market more than 60 days, and the share with a price cut. When both are rising while new listings fall, the market is not loosening across the board. It is splitting into fresh, well-priced homes that still move and older listings that are waiting for a seller to accept the new number.",
+      },
+      {
+        type: "two-col",
+        left: {
+          label: "If You Are Buying",
+          text: "Your leverage is real, but it is concentrated in the listings that have already sat. A home 75 days in with one price cut behind it is a different negotiation than a home listed last Thursday. Ask your Realtor® to pull days on market and price history before you write, and expect fresh, well-prepared listings to still draw competition in the price bands where Oakland County is thin.",
+        },
+        right: {
+          label: "If You Are Selling",
+          text: "With new listings down 8 percent, a fresh listing has less competition than the headline suggests. That is an opportunity, not a cushion. Price for the market buyers are in today, not the one from April, because the homes inflating the inventory count are mostly the ones that did not. You do not want to become part of that statistic in February.",
+        },
+      },
+      {
+        type: "h2",
+        text: "Three Questions to Ask Before You Act",
+      },
+      {
+        type: "bullets",
+        items: [
+          "How many of the homes in my price range are new in the last 30 days, and how many have been sitting for 60 or more?",
+          "Of the homes that went under contract nearby this fall, how many had a price reduction first, and how large was it?",
+          "Is the inventory growth in my town coming from new listings, or from the same listings getting older?",
+        ],
+      },
+      {
+        type: "h2",
+        text: "The Longer View",
+      },
+      {
+        type: "paragraph",
+        text: "Markets rarely turn on the headline number. They turn on the composition underneath it. In past cycles, the real loosening came when owners decided they could sell and buy at the same time, and new listings climbed alongside inventory. We are not there yet. Until new listings start rising, Southeast Michigan is a market of selective leverage rather than broad surplus. Buyers should negotiate hard where the data supports it, and sellers should price so they are never on the wrong side of it.",
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
