@@ -5928,6 +5928,123 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "rates-7-15-percent-price-cuts-matter-more-oakland-county-december-2026",
+    title:
+      "Rates Fell to 7.15 Percent. On an Oakland County Home, That Is Worth About $16 a Month.",
+    excerpt:
+      "Mortgage rates just hit their lowest level in over a month, and that is the headline everyone shared. The number that matters more here is 44 percent, the share of metro Detroit listings with a price cut.",
+    date: "2026-12-21",
+    author: "Sarah",
+    category: "Buyer Tips",
+    readTime: "5 min read",
+    image: "/images/insights/grants-rates-real-math.jpg",
+    imageAlt: "Calculator, mortgage paperwork, house keys, and a small model house on a kitchen counter",
+    relatedSlugs: [
+      "inventory-up-new-listings-down-stale-listings-oakland-county-december-2026",
+      "seller-concessions-arm-share-oakland-county-september-2026",
+      "cost-of-waiting-13-months-oakland-county-2026",
+    ],
+    relatedCitySlugs: [
+      "troy-mi",
+      "rochester-hills-mi",
+      "royal-oak-mi",
+      "west-bloomfield-mi",
+      "clarkston-mi",
+      "shelby-township-mi",
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Freddie Mac reported Thursday that the average 30-year fixed rate slipped to 7.15 percent from 7.23 percent, its lowest level in over a month. It was the friendliest housing headline of a rough December, and buyers who have been waiting for a sign started asking whether this is it.",
+      },
+      {
+        type: "paragraph",
+        text: "So let's put a dollar figure on it. The median Oakland County sale in November was $370,000, according to RE/MAX of Southeastern Michigan figures published by DBusiness. With 20 percent down, last week's rate drop lowers principal and interest on that home by about $16 a month. That is welcome. It is not a reason to buy a house, and it is not a reason to have waited for one.",
+      },
+      {
+        type: "h2",
+        text: "The Number That Deserved the Headline",
+      },
+      {
+        type: "paragraph",
+        text: "Last month the Detroit Free Press published Real Estate One's analysis of Realcomp data for Wayne, Oakland, and Macomb counties. About 44 percent of homes on the market had taken a price reduction, and the typical cut was about 6 percent. In October, 53 percent of sales closed below the final asking price, up from 48 percent a year earlier. Note the word final. More than half of buyers paid less than the last number the seller settled on.",
+      },
+      {
+        type: "paragraph",
+        text: "Run that through the same house. Take 6 percent off $370,000 and the price is $347,800. At 7.15 percent with 20 percent down, principal and interest falls by about $120 a month, and the down payment shrinks by $4,440. To get the same payment without the price cut, rates would have to fall to roughly 6.5 percent. Nobody can schedule that. A price is something you can discuss this week.",
+      },
+      {
+        type: "stat-row",
+        stats: [
+          {
+            label: "Last week's rate drop",
+            value: "$16/mo",
+            note: "7.23% to 7.15% on a $370,000 home, 20% down",
+          },
+          {
+            label: "A 6% price cut",
+            value: "$120/mo",
+            note: "Same home and terms at 7.15%, plus $4,440 less down",
+          },
+          {
+            label: "Rate needed to match it",
+            value: "6.5%",
+            note: "Approximate. The average a year ago was 6.21%",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "Leverage Is Not the Same in Every County",
+      },
+      {
+        type: "paragraph",
+        text: "Before anyone writes an offer 6 percent under asking on principle, look at how differently the counties are behaving. In that same RE/MAX report, Oakland County sales fell 11.6 percent from last November, yet the median price rose 5.7 percent. Macomb sales fell 17.8 percent and the median slipped 3.5 percent, to $250,909. Wayne was flat at $211,000. In Livingston, sales rose 9 percent and the median climbed 6.8 percent, to $411,000.",
+      },
+      {
+        type: "paragraph",
+        text: "Metro-wide supply reached 4.4 months, up from 3.4 a year ago. That gives buyers more room than they had, but it does not make every seller flexible. The 44 percent figure covers three counties combined, so treat it as a sign that negotiation is normal again, not as a discount you are owed in Birmingham or Troy.",
+      },
+      {
+        type: "callout",
+        label: "How I would use the 6 percent",
+        text: "Ask whether the cut has already happened. A home listed at $395,000 and now at $370,000 has absorbed its 6 percent, and the seller may be close to done. A home still at its original price after 60 days has not had that conversation yet. The second one is usually where the room is.",
+      },
+      {
+        type: "two-col",
+        left: {
+          label: "If You Are Buying",
+          text: "Shop the price history before you shop the rate. Ask your Realtor® for days on market, every prior price, and closed sales from the last 90 days. Then have your lender price two versions of the same deal: a lower price, and a seller credit toward your rate. Depending on your down payment and how long you keep the loan, either one can win.",
+        },
+        right: {
+          label: "If You Are Selling",
+          text: "A small rate dip will not rescue a price the market has already passed on. Eight hundredths of a point does not bring a new group of buyers to your door. If you have been listed since fall, decide on your number now, before January brings fresh competition. If you are listing after the holidays, start where the closed sales are.",
+        },
+      },
+      {
+        type: "h2",
+        text: "Before You Wait for the Next Rate Headline",
+      },
+      {
+        type: "bullets",
+        items: [
+          "Work out what a quarter point is worth on your actual loan amount. On a $296,000 loan near today's rates, it is about $50 a month.",
+          "Compare that with what a realistic negotiation would save on the homes you are watching.",
+          "Remember that rates can be revisited later if they fall and you qualify to refinance. The price you pay is permanent.",
+          "Buy only if today's payment works. A future refinance is a possibility, not a plan.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "The Longer View",
+      },
+      {
+        type: "paragraph",
+        text: "In every cycle, buyers watch the rate because it is printed every Thursday. The negotiation gets less attention because it happens one kitchen table at a time. When rates do fall in a meaningful way, more buyers tend to show up, and the willingness to negotiate is often the first thing to go. This winter the rate is high and the seller is listening. That trade is worth understanding before it changes.",
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
