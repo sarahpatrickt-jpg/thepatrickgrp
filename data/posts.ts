@@ -6045,6 +6045,125 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "2027-housing-forecasts-graded-against-2026-oakland-county",
+    title: "The 2027 Housing Forecasts Are Out. Grade the 2026 Ones First.",
+    excerpt:
+      "A year ago, two of the biggest names in housing data said mortgage rates would average 6.3 percent in 2026. They end the year at 7.21. Here is how to use the 2027 predictions without betting your house on them.",
+    date: "2026-12-28",
+    author: "Sarah",
+    category: "Market Update",
+    readTime: "5 min read",
+    image: "/images/insights/best-time-to-sell.jpg",
+    imageAlt: "Brick home with a front walk, spring garden beds, and a blank yard sign",
+    relatedSlugs: [
+      "rates-7-15-percent-price-cuts-matter-more-oakland-county-december-2026",
+      "cost-of-waiting-13-months-oakland-county-2026",
+      "inventory-up-new-listings-down-stale-listings-oakland-county-december-2026",
+    ],
+    relatedCitySlugs: [
+      "birmingham-mi",
+      "troy-mi",
+      "rochester-hills-mi",
+      "royal-oak-mi",
+      "northville-mi",
+      "clarkston-mi",
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "It is forecast season. Redfin expects mortgage rates to average 7.1 percent in 2027, which would be the highest annual average since 2000. Realtor.com says 6.9 percent. Numbers like these tend to get repeated as if they were already on the calendar.",
+      },
+      {
+        type: "paragraph",
+        text: "Before you plan a move around either one, pull up what the same two companies published last December. Redfin and Realtor.com both predicted that 30-year rates would average 6.3 percent in 2026. Freddie Mac's weekly survey has averaged about 6.6 percent this year, and last Thursday's reading was 7.21 percent.",
+      },
+      {
+        type: "h2",
+        text: "A Small Miss on Paper, a Large One at the Closing Table",
+      },
+      {
+        type: "paragraph",
+        text: "Three tenths of a point sounds like a respectable miss. The trouble is that nobody borrows at the annual average. You borrow at the rate available the week you lock, and in 2026 that ranged from 5.98 percent in late February to 7.40 percent in October. On a $370,000 home, Oakland County's November median, with 20 percent down, the distance between those two weeks is about $279 a month in principal and interest.",
+      },
+      {
+        type: "stat-row",
+        stats: [
+          {
+            label: "2026 rate forecast",
+            value: "6.3%",
+            note: "Annual average predicted by both Redfin and Realtor.com in December 2025",
+          },
+          {
+            label: "Where 2026 is ending",
+            value: "7.21%",
+            note: "Freddie Mac 30-year average, December 24. A year ago it was 6.18%",
+          },
+          {
+            label: "Low week to high week",
+            value: "$279/mo",
+            note: "5.98% vs. 7.40% on a $370,000 home, 20% down",
+          },
+        ],
+      },
+      {
+        type: "h2",
+        text: "What They Said About Metro Detroit",
+      },
+      {
+        type: "paragraph",
+        text: "Realtor.com also published a local call for 2026: metro Detroit prices up 4.2 percent, sales down 1.2 percent. The full-year totals are not in yet, but the most recent month leaned well away from that. RE/MAX of Southeastern Michigan reported that November sales across the region fell 11.6 percent from a year earlier, while the median price rose 1.8 percent. One month is not a year. Still, the direction on price held up in that report, and the slowdown in sales looks far deeper than anyone penciled in.",
+      },
+      {
+        type: "paragraph",
+        text: "For 2027, Realtor.com has metro Detroit prices up 3.7 percent and sales up 0.5 percent. Zillow has home values up 2.2 percent and sales down 2.5 percent. They measure slightly different things, but notice what they share. Both expect prices here to rise, and both expect more growth here than in the country as a whole. They do not agree on whether more homes will sell or fewer.",
+      },
+      {
+        type: "callout",
+        label: "The part worth trusting",
+        text: "Forecasts are most useful for direction and least useful for timing. Modest price growth in metro Detroit is a reasonable planning assumption. A specific mortgage rate in a specific month is not. The gap between the two 2027 rate forecasts is two tenths of a point. Last year both missed by more than that, in the same direction.",
+      },
+      {
+        type: "h2",
+        text: "One Region, Several Markets",
+      },
+      {
+        type: "paragraph",
+        text: "A metro forecast also blends together places that are not behaving alike. In that same November report, Oakland County's median rose 5.7 percent and Livingston's rose 6.8 percent, to $411,000. Macomb's slipped 3.5 percent, to $250,909. Wayne's was roughly flat at $211,000. No single percentage describes all four, and it certainly does not describe your street.",
+      },
+      {
+        type: "two-col",
+        left: {
+          label: "If You Are Buying in 2027",
+          text: "Set your budget at today's rate and test it half a point higher. If the payment still works, the forecast stops mattering. A buyer who passed in February because rates were supposed to stay in the low sixes had a reasonable theory and an expensive result. If rates do fall later, you may be able to refinance. You cannot go back and lock last winter's rate.",
+        },
+        right: {
+          label: "If You Are Selling in 2027",
+          text: "Do not add next year's predicted appreciation to this year's price. A buyer's appraiser will be looking at closed sales, not predictions. With regional supply at 4.4 months, up from 3.4 a year ago, buyers have more to compare you against. Price from the last 90 days of closings near you and let any growth show up in the offers.",
+        },
+      },
+      {
+        type: "h2",
+        text: "What to Watch Instead",
+      },
+      {
+        type: "bullets",
+        items: [
+          "Closed sales in your own neighborhood over the last 90 days. That is the closest thing to a price forecast you can act on.",
+          "Months of supply in your price range, not the metro average. A $300,000 home and a $900,000 home can sit in different markets on the same day.",
+          "Your own calendar. A job change, a lease ending, or a house that no longer fits is better information than anyone's rate model.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "The Longer View",
+      },
+      {
+        type: "paragraph",
+        text: "Forecasts are worth reading. The people who write them are careful, and they are working with the same uncertainty as the rest of us. What the past cycles have taught me is that the people who did well were rarely the ones who guessed the rate. They bought a home they could carry, or sold at a price the market supported, and had a plan that worked even if the prediction did not. Build that plan first. Then read the forecast.",
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
