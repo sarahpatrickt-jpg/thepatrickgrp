@@ -3,13 +3,13 @@
  *
  * All qualification logic runs client-side. No API needed.
  * Data sourced from MSHDA, county housing authorities, and federal programs.
- * Last updated: December 1, 2026
+ * Last updated: January 1, 2027
  */
 
 // Monthly grant task: bump BOTH dates when refreshing this file.
 // Shown on /grants and in its structured data; freshness is a citation signal.
-export const GRANTS_LAST_UPDATED = "December 1, 2026";
-export const GRANTS_LAST_UPDATED_ISO = "2026-12-01";
+export const GRANTS_LAST_UPDATED = "January 1, 2027";
+export const GRANTS_LAST_UPDATED_ISO = "2027-01-01";
 
 // ── Types ────────────────────────────────────────────────────────────────────
 
@@ -141,6 +141,9 @@ const DETROIT_DPA_INCOME: Record<number, number> = {
   8: 110_700,
 };
 
+// Tobias Harris Homeownership Initiative: published minimum income, no published maximum.
+const THHI_MIN_INCOME = 45_000;
+
 // Wayne County communities that run their own funds and are therefore outside
 // the countywide Wayne County / National Faith DPA program.
 const WAYNE_DPA_EXCLUDED_CITIES = [
@@ -225,7 +228,7 @@ export const programs: GrantProgram[] = [
     id: "mshda-10k-dpa",
     name: "MSHDA MI 10K DPA",
     amount: "Up to $10,000",
-    type: "forgivable-loan",
+    type: "loan",
     description:
       "MSHDA's MI 10K DPA is Michigan's primary down payment assistance program, providing up to $10,000 as a 0% interest second mortgage with no monthly payments. It is available statewide across all 83 counties and must be paired with a MSHDA MI Home Loan first mortgage. Repayment is deferred until you sell, refinance, pay off the first mortgage, or stop occupying the home. It replaced MSHDA's older $7,500 MI DPA program, which was discontinued in May 2023.",
     highlights: [
@@ -329,7 +332,7 @@ export const programs: GrantProgram[] = [
       return {
         eligible: false,
         missing: [
-          "Funding currently exhausted and the program is closed to new applications as of December 2026; check back",
+          "Funding currently exhausted and the program is closed to new applications as of January 2027; check back",
         ],
       };
     },
@@ -388,6 +391,7 @@ export const programs: GrantProgram[] = [
       "Must not have owned property in the last three years (or lost a Detroit home to tax foreclosure between 2010 and 2016)",
       "Household income at or below 80% of area median income",
       "Assistance cannot exceed 50% of the purchase price",
+      "Must contribute at least $1,000 of your own funds",
       "Must remain the principal resident for three years or repay pro rata",
       "Homebuyer education course required",
     ],
@@ -402,6 +406,43 @@ export const programs: GrantProgram[] = [
       if (p.annualIncome > limit)
         missing.push(
           `Household income must be under $${limit.toLocaleString()} for a ${p.householdSize}-person household`
+        );
+      return { eligible: missing.length === 0, missing };
+    },
+  },
+  {
+    id: "thhi-detroit",
+    name: "Tobias Harris Homeownership Initiative (Detroit)",
+    amount: "Up to 40% of purchase price",
+    type: "loan",
+    description:
+      "This shared-appreciation second mortgage, backed by MSHDA and private donors, was announced at up to 40% of the purchase price for first-time buyers in Detroit. It expanded from select neighborhoods to the whole city in 2026. There is no interest and no monthly payment. When you sell, refinance, or reach 30 years, you repay the original amount plus a share of any increase in the home's value, so weigh the long-term cost as well as the upfront help. The first mortgage runs through Guild Mortgage.",
+    highlights: [
+      "Announced at up to 40% of the purchase price",
+      "No interest and no monthly payments on the assistance",
+      "Repay the original amount plus a share of appreciation",
+      "If the home loses value, you repay only principal and fees",
+    ],
+    requirements: [
+      "Purchasing within Detroit city limits",
+      "First-time homebuyer",
+      "Current or former Wayne County resident",
+      "Annual income of at least $45,000",
+      "Minimum 3% down payment",
+      "First mortgage through Guild Mortgage",
+      "Primary residence only",
+      "Confirm current funding and the maximum amount with the lender",
+    ],
+    url: "https://www.thhidetroit.com",
+    qualify: (p) => {
+      const missing: string[] = [];
+      if (!p.livesInDetroit)
+        missing.push("Property must be within Detroit city limits");
+      if (!p.isFirstTimeBuyer)
+        missing.push("Must be a first-time homebuyer");
+      if (p.annualIncome < THHI_MIN_INCOME)
+        missing.push(
+          `Annual income must be at least $${THHI_MIN_INCOME.toLocaleString()}`
         );
       return { eligible: missing.length === 0, missing };
     },
@@ -428,7 +469,7 @@ export const programs: GrantProgram[] = [
       "HUD-approved homebuyer education course required",
       "Mortgage pre-approval required before applying",
     ],
-    url: "https://nationalfaith.org/dpa/wayne/",
+    url: "https://nationalfaith.org/dpa/wayne-county/?state=mi",
     qualify: (p) => {
       const missing: string[] = [];
       if (p.county !== "Wayne")
@@ -468,7 +509,7 @@ export const programs: GrantProgram[] = [
       "No more than $20,000 in liquid assets",
       "HUD-approved homebuyer education course required",
     ],
-    url: "https://nationalfaith.org/dpa/wayne/",
+    url: "https://nationalfaith.org/dpa/wayne-county/?state=mi",
     qualify: (p) => {
       const missing: string[] = [];
       if (p.county !== "Wayne")
@@ -505,6 +546,7 @@ export const programs: GrantProgram[] = [
       "First-time homebuyer",
       "Household income at or below 80% of area median income",
       "Must contribute 1% of the sales price or $500, whichever is greater",
+      "No more than $30,000 in assets or cash reserves",
       "Eight hours of housing counseling required",
     ],
     url: "https://gcmpc.org/down-payment-assistance/",
@@ -529,14 +571,14 @@ export const programs: GrantProgram[] = [
   {
     id: "washtenaw-oced",
     name: "Washtenaw County OCED DPA",
-    amount: "Varies by cycle",
+    amount: "No open cycle published",
     type: "forgivable-loan",
     description:
-      "The Washtenaw County Office of Community and Economic Development provides down payment assistance for income-qualified buyers purchasing within the county. Funding opens in cycles and the award structure varies between a forgivable loan and a deferred second mortgage, so confirm the current terms and application window with OCED before counting on it.",
+      "The Washtenaw County Office of Community and Economic Development has supported income-qualified homebuyers in past funding cycles. The county does not currently publish an open down payment assistance program, award amount, or application window, so contact OCED directly before counting on it.",
     highlights: [
-      "Forgivable loan or deferred second mortgage",
+      "Past assistance varied by funding cycle",
       "Washtenaw County purchases",
-      "Funding opens in cycles, confirm current window",
+      "No open application window currently published",
     ],
     requirements: [
       "Purchasing in Washtenaw County",
@@ -544,7 +586,7 @@ export const programs: GrantProgram[] = [
       "Homebuyer education required",
       "Award amount and terms vary by funding cycle",
     ],
-    url: "https://www.washtenaw.org/839/Office-of-Community-Economic-Developmen",
+    url: "https://www.washtenaw.org/oced",
     qualify: (p) => {
       const missing: string[] = [];
       if (p.county !== "Washtenaw")
@@ -554,6 +596,10 @@ export const programs: GrantProgram[] = [
         missing.push(
           `Household income must be under $${limit.toLocaleString()} for a ${p.householdSize}-person household`
         );
+      // OCED publishes no open DPA cycle as of January 2027, so never auto-qualify
+      missing.push(
+        "No open funding cycle is currently published, contact Washtenaw County OCED to confirm availability"
+      );
       return { eligible: missing.length === 0, missing };
     },
   },
@@ -563,21 +609,24 @@ export const programs: GrantProgram[] = [
     amount: "Up to $25,000",
     type: "forgivable-loan",
     description:
-      "The City of Warren covers half of the required down payment plus up to $3,500 in closing costs, to a maximum of $25,000 per household based on demonstrated need. It is a federally funded HOME program, structured as a deferred second mortgage that is fully forgiven at the end of the affordability period: five years for awards under $15,000, ten years for awards between $15,000 and $25,000.",
+      "The City of Warren covers half of the required down payment plus up to $3,500 in closing costs, to a maximum of $25,000 per household based on demonstrated need. It applies only to homes the city itself owns and is selling, so the number of eligible properties at any time is small. It is a federally funded HOME program, structured as a deferred second mortgage that is fully forgiven five years after closing.",
     highlights: [
       "Up to $25,000 based on need",
-      "No payments, fully forgiven after 5 to 10 years",
+      "No payments, fully forgiven after five years",
       "Covers half your down payment plus closing costs",
-      "The largest local program in Macomb County",
+      "Limited to city-owned homes listed for sale by Warren",
     ],
     requirements: [
-      "Purchasing in the City of Warren",
+      "Purchasing a city-owned property from the City of Warren",
+      "Must not currently own a home",
       "Household income at or below 80% of area median income",
       "Must be your primary residence",
-      "Primary mortgage lender must meet city eligibility criteria",
+      "Fixed-rate mortgage through a lender that meets city eligibility criteria",
+      "Housing costs at or below 30% of income, total debt at or below 45%",
+      "No more than $15,000 in combined gift money and other assistance",
       "Homebuyer education required",
     ],
-    url: "https://www.cityofwarren.org/community-development/",
+    url: "https://www.cityofwarren.org/government/c-e-d-development/homes-for-sale/",
     qualify: (p) => {
       const missing: string[] = [];
       if (p.county !== "Macomb" || p.city !== "Warren")
@@ -587,6 +636,9 @@ export const programs: GrantProgram[] = [
         missing.push(
           `Household income must be under $${limit.toLocaleString()} for a ${p.householdSize}-person household`
         );
+      missing.push(
+        "Home must be a city-owned property listed for sale by Warren, check the city's current list"
+      );
       return { eligible: missing.length === 0, missing };
     },
   },
@@ -613,7 +665,7 @@ export const programs: GrantProgram[] = [
       // Funding exhausted, always near-miss so users know it exists
       return {
         eligible: false,
-        missing: ["Funding currently exhausted (depleted May 2025), no renewal announced as of December 2026; check back"],
+        missing: ["Funding currently exhausted (depleted May 2025), no renewal announced as of January 2027; check back"],
       };
     },
   },
@@ -787,12 +839,12 @@ export const programs: GrantProgram[] = [
     amount: "Up to $10,000",
     type: "grant",
     description:
-      "Wells Fargo's Homebuyer Access grant provides $10,000 toward down payment for buyers at or below 120% of area median income in underserved communities. It never has to be repaid. The program runs in 21 metro areas nationwide and no Michigan market is currently on that list, so Southeast Michigan buyers are not eligible today. Worth rechecking if Wells Fargo expands again.",
+      "Wells Fargo's Homebuyer Access grant provides up to $10,000 toward down payment for buyers at or below 120% of area median income in underserved communities. It never has to be repaid. Grant amounts now start at $5,000 and vary by location. No Michigan market appears on the metro list Wells Fargo last published, so confirm with a Wells Fargo loan officer before counting on it.",
     highlights: [
       "Up to $10,000 down payment grant",
       "No repayment required",
       "Income limit is a generous 120% of area median income",
-      "Not currently offered in any Michigan metro",
+      "No Michigan metro on Wells Fargo's last published list",
     ],
     requirements: [
       "Property must be in an eligible Wells Fargo metro area",
@@ -800,13 +852,13 @@ export const programs: GrantProgram[] = [
       "Household income at or below 120% of area median income",
       "Primary residence only",
     ],
-    url: "https://www.wellsfargo.com/mortgage/jump/down-payment-help",
+    url: "https://www.wellsfargo.com/mortgage/buying-a-house/affordable-options/",
     qualify: () => {
-      // Michigan is not among the eligible metro areas as of December 2026
+      // No Michigan metro on the last published list (Dec 2024 release, rechecked January 2027)
       return {
         eligible: false,
         missing: [
-          "Not currently offered in any Michigan metro area; confirm with a Wells Fargo loan officer in case the program expands",
+          "No Michigan metro is on Wells Fargo's last published list; confirm current availability with a Wells Fargo loan officer",
         ],
       };
     },
@@ -817,12 +869,12 @@ export const programs: GrantProgram[] = [
     amount: "Up to $5,000",
     type: "grant",
     description:
-      "Wells Fargo offers up to $5,000 in closing cost credits for buyers at or below 80% of area median income, stackable with the Homebuyer Access grant for up to $15,000 combined. Like Homebuyer Access, it is limited to Wells Fargo's eligible metro areas, and no Michigan market is currently on that list.",
+      "Wells Fargo offers up to $5,000 in closing cost credits for buyers at or below 80% of area median income, stackable with the Homebuyer Access grant for up to $15,000 combined. Like Homebuyer Access, it is limited to Wells Fargo's eligible areas, and no Michigan market appears on the metro list the bank last published.",
     highlights: [
       "Up to $5,000 toward closing costs",
       "For buyers at or below 80% AMI",
       "Can combine with Homebuyer Access grant",
-      "Not currently offered in any Michigan metro",
+      "No Michigan metro on Wells Fargo's last published list",
     ],
     requirements: [
       "Household income at or below 80% AMI",
@@ -830,12 +882,12 @@ export const programs: GrantProgram[] = [
       "Must use Wells Fargo for your mortgage",
       "Primary residence only",
     ],
-    url: "https://www.wellsfargo.com/mortgage/jump/down-payment-help",
+    url: "https://www.wellsfargo.com/mortgage/buying-a-house/affordable-options/",
     qualify: () => {
       return {
         eligible: false,
         missing: [
-          "Not currently offered in any Michigan metro area; confirm with a Wells Fargo loan officer in case the program expands",
+          "No Michigan metro is on Wells Fargo's last published list; confirm current availability with a Wells Fargo loan officer",
         ],
       };
     },
@@ -903,7 +955,7 @@ export const programs: GrantProgram[] = [
       return {
         eligible: false,
         missing: [
-          "Funding currently exhausted, the 2026 round is closed as of December 2026; check back for the next round",
+          "Funding currently exhausted, the 2026 round is closed as of January 2027; check back for the next round",
         ],
       };
     },
@@ -911,12 +963,12 @@ export const programs: GrantProgram[] = [
   {
     id: "fhlb-homeboost",
     name: "FHLB HomeBoost",
-    amount: "Up to $25,000",
+    amount: "Up to $20,000",
     type: "grant",
     description:
-      "FHLBank Indianapolis's HomeBoost program provides up to $25,000 in down payment, closing cost, and counseling assistance for first-generation, first-time homebuyers in Michigan and Indiana at or below 120% of area median income. The 2026 round opened July 8 with a $5.3 million allocation and is now closed. Awards are first-come first-served through participating member lenders, so watch for the next annual round.",
+      "FHLBank Indianapolis's HomeBoost program provides up to $20,000 (or 20% of the purchase price, whichever is less) in down payment, closing cost, and counseling assistance for first-generation, first-time homebuyers in Michigan and Indiana at or below 120% of area median income. The 2026 round opened July 8 with a $5.3 million allocation and is now closed. Awards are first-come first-served through participating member lenders, so watch for the next annual round.",
     highlights: [
-      "Up to $25,000 in assistance",
+      "Up to $20,000 in assistance",
       "For first-generation, first-time homebuyers",
       "Generous 120% AMI income limit",
       "2026 round closed, watch for the next round",
@@ -936,7 +988,7 @@ export const programs: GrantProgram[] = [
       return {
         eligible: false,
         missing: [
-          "Funding currently exhausted, the 2026 round is closed as of December 2026; check back for the next round",
+          "Funding currently exhausted, the 2026 round is closed as of January 2027; check back for the next round",
         ],
       };
     },
